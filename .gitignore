@@ -1,0 +1,8 @@
+.env
+*.iso
+*.vdi
+*.key
+*.pfx
+*.pcap
+*.pcapng
+*password*
