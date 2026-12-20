@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="s8PeTbs7ooNEsORpLRk-">
+    <mxGraphModel dx="1704" dy="992" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;fontStyle=1;fontSize=16;" value="MH4-PC (my computer, Windows 10)&lt;div&gt;192.168.0.107&lt;/div&gt;" vertex="1">
+          <mxGeometry height="560" width="770" x="40" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=16;" value="CedarNet (VirtualBox NAT network) 10.10.10.0/24" vertex="1">
+          <mxGeometry height="460" width="670" x="90" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-10" edge="1" parent="1" source="Xcggjoa2rKtcTbgsJLmg-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;endArrow=none;endFill=0;" target="Xcggjoa2rKtcTbgsJLmg-4">
+          <mxGeometry relative="1" x="0.0031" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-11" edge="1" parent="1" source="Xcggjoa2rKtcTbgsJLmg-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;endArrow=none;endFill=0;" target="Xcggjoa2rKtcTbgsJLmg-5">
+          <mxGeometry relative="1" x="0.0031" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="VirtualBox gateway&lt;div&gt;10.10.10.1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="315" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="DC01 (server)&lt;div&gt;Windows Server 2022&lt;/div&gt;&lt;div&gt;10.10.10.10 (fixed)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="240" x="130" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;fillColor=#d5e8d4;strokeColor=#82b366;" value="PC01 (staff PC)&lt;div&gt;Windows 10 Pro&lt;/div&gt;&lt;div&gt;10.10.10.4 (automatic)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="240" x="480" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-8" edge="1" parent="1" source="Xcggjoa2rKtcTbgsJLmg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;endArrow=none;endFill=0;" target="Xcggjoa2rKtcTbgsJLmg-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-9" edge="1" parent="1" source="Xcggjoa2rKtcTbgsJLmg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;endArrow=none;endFill=0;" target="Xcggjoa2rKtcTbgsJLmg-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Tenda home router&lt;div&gt;192.168.0.1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="315" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Xcggjoa2rKtcTbgsJLmg-7" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;fontSize=15;" value="Internet" vertex="1">
+          <mxGeometry height="70" width="160" x="345" y="10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
