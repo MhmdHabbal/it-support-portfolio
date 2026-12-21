@@ -2,8 +2,8 @@
 
 This wasn't an exercise. It happened while I was building the lab.
 
-**Date:** 20 December 2026
-**Server:** DC01, Windows Server 2022, 10.10.10.10
+**Date:** 20 December 2026  
+**Server:** DC01, Windows Server 2022, 10.10.10.10  
 **Tried from:** my laptop (through a VirtualBox port forwarding rule) and PC01 (on the same network as DC01)
 
 ## The problem
@@ -14,10 +14,10 @@ I couldn't open a Remote Desktop session to DC01. From my laptop, it stopped wit
 
 I had help from an AI assistant to decide what to check.
 
-1. **The port forwarding rule.** It was correct: 127.0.0.1 port 3390 on my laptop goes to 10.10.10.10 port 3389.
-2. **The network.** PC01 could ping DC01, so the two machines could reach each other.
-3. **The firewall on DC01.** The Remote Desktop rules were allowed.
-4. **The port.** From PC01, `Test-NetConnection 10.10.10.10 -Port 3389` failed, even though ping worked.
+1. **The port forwarding rule.** It was correct: 127.0.0.1 port 3390 on my laptop goes to 10.10.10.10 port 3389.  
+2. **The network.** PC01 could ping DC01, so the two machines could reach each other.  
+3. **The firewall on DC01.** The Remote Desktop rules were allowed.  
+4. **The port.** From PC01, `Test-NetConnection 10.10.10.10 -Port 3389` failed, even though ping worked.  
 5. **The server itself.** On DC01, I opened **Resource Monitor > Network > Listening Ports**. Port 3389 was not in the list.
 
 ## The cause
