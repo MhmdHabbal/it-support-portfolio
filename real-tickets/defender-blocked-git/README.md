@@ -2,7 +2,7 @@
 
 This wasn't an exercise. It happened while I was setting up this portfolio.
 
-**Date:** 20 December 2026
+**Date:** 20 December 2026  
 **Machine:** my Windows 10 laptop
 
 ## The problem
