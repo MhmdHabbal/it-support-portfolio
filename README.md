@@ -44,6 +44,13 @@ Ticked labs are finished. The others are still in progress.
 - [ ] [Lab 29: Prepare a new PC from start to finish](labs/29-prepare-a-new-pc-from-start-to-finish/README.md) (PC deployment, onboarding, checklist)
 - [ ] [Lab 30: Ticket week](labs/30-ticket-week/README.md) (Everything, under time pressure)
 
+## Real tickets
+Problems that really happened while I built the lab, and how I fixed them.
+
+- [The server kept freezing](real-tickets/dc01-freezing/README.md)
+- [Windows Defender blocked Git](real-tickets/defender-blocked-git/README.md)
+- [Remote Desktop wasn't listening](real-tickets/remote-desktop-not-listening/README.md)
+
 ## Also here
 - `scripts/`: PowerShell I use in the labs. Files that start with `Break-` create faults on purpose and are for a lab only.
 - `configs/`: configuration files, without passwords
