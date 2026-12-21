@@ -2,8 +2,8 @@
 
 This wasn't an exercise. It happened while I was building the lab.
 
-**Date:** 20 December 2026
-**Machine:** DC01, a Windows Server 2022 virtual machine in VirtualBox 7.2.22
+**Date:** 20 December 2026  
+**Machine:** DC01, a Windows Server 2022 virtual machine in VirtualBox 7.2.22  
 **Host:** Windows 10 laptop, Intel i7-5500U, 16 GB RAM, SSD
 
 ## The problem
