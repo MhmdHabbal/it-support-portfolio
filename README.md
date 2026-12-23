@@ -13,7 +13,7 @@ I follow a guided study plan. I do each lab once with the steps, then again from
 Ticked labs are finished. The others are still in progress.
 
 - [x] [Lab 1: Build the Cedar Trading lab](labs/01-build-the-cedar-trading-lab/README.md) (Virtualization, Windows install, documentation)
-- [ ] [Lab 2: Read a sick PC before touching it](labs/02-read-a-sick-pc-before-touching-it/README.md) (Event Viewer, services, Reliability Monitor, PowerShell)
+- [x] [Lab 2: Read a sick PC before touching it](labs/02-read-a-sick-pc-before-touching-it/README.md) (Event Viewer, services, Reliability Monitor, PowerShell)
 - [ ] [Lab 3: "My computer is so slow"](labs/03-my-computer-is-so-slow/README.md) (Performance, startup apps, disk space)
 - [ ] [Lab 4: The PC that won't start](labs/04-the-pc-that-won-t-start/README.md) (Boot process, recovery environment, bcdboot)
 - [ ] [Lab 5: Drivers, disks and damaged Windows files](labs/05-drivers-disks-and-damaged-windows-files/README.md) (Device Manager, Disk Management, SFC, DISM)
@@ -50,6 +50,8 @@ Problems that really happened while I built the lab, and how I fixed them.
 - [The server kept freezing](real-tickets/dc01-freezing/README.md)
 - [Windows Defender blocked Git](real-tickets/defender-blocked-git/README.md)
 - [Remote Desktop wasn't listening](real-tickets/remote-desktop-not-listening/README.md)
+- [PC01's clock was 10 hours behind](real-tickets/wrong-time-zone/README.md)
+- [PowerShell couldn't find my script](real-tickets/script-saved-as-txt/README.md)
 
 ## Also here
 - `scripts/`: PowerShell I use in the labs. Files that start with `Break-` create faults on purpose and are for a lab only.

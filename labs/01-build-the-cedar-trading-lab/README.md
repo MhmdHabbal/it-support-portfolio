@@ -31,6 +31,7 @@ Everything was tested on virtual machines, because a mistake on a real server ca
 Problems on the way are in my real tickets:  
 - [DC01 kept freezing](../../real-tickets/dc01-freezing/README.md)  
 - [Defender blocked Git](../../real-tickets/defender-blocked-git/README.md)
+- [Remote Desktop wasn't listening](../../real-tickets/remote-desktop-not-listening/README.md)
 
 ## Proof
 ![Network diagram](screenshots/network-diagram.png)  
