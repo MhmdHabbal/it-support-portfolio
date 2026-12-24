@@ -38,9 +38,13 @@ Ticked labs are finished. The others are still in progress.
 - [ ] [Lab 23: Manage PCs from the cloud with Intune](labs/23-manage-pcs-from-the-cloud-with-intune/README.md) (Intune, compliance, app deployment)
 - [ ] [Lab 24: A leaver and a hacked account](labs/24-a-leaver-and-a-hacked-account/README.md) (Offboarding, incident response)
 - [ ] [Lab 25: Run a real ticket system](labs/25-run-a-real-ticket-system/README.md) (GLPI, Linux, Docker, SLA)
+- [ ] [Lab 32: Work in ServiceNow and Jira](labs/32-work-in-servicenow-and-jira/README.md) (ServiceNow, Jira Service Management, ITIL basics)
 - [ ] [Lab 26: A firewall and a VPN for the branch office](labs/26-a-firewall-and-a-vpn-for-the-branch-office/README.md) (OPNsense, rules, WireGuard)
 - [ ] [Lab 27: Harden the PCs and handle a phishing email](labs/27-harden-the-pcs-and-handle-a-phishing-email/README.md) (LAPS, patching, Defender, phishing)
+- [ ] [Lab 33: Help a user who isn't in the room](labs/33-help-a-user-who-isn-t-in-the-room/README.md) (Quick Assist, remote support, identity checks)
+- [ ] [Lab 34: Talk to users](labs/34-talk-to-users/README.md) (Communication, difficult calls, writing to users)
 - [ ] [Lab 28: A morning health report](labs/28-a-morning-health-report/README.md) (PowerShell, scheduled task, monitoring)
+- [ ] [Lab 35: On call: the alert nobody expected](labs/35-on-call-the-alert-nobody-expected/README.md) (On-call, severity, runbooks, handover)
 - [ ] [Lab 29: Prepare a new PC from start to finish](labs/29-prepare-a-new-pc-from-start-to-finish/README.md) (PC deployment, onboarding, checklist)
 - [ ] [Lab 30: Ticket week](labs/30-ticket-week/README.md) (Everything, under time pressure)
 
